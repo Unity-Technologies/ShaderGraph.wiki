@@ -18,9 +18,6 @@ All **Ports** have a Stage Capability. This determines whether this port is capa
 
 Some shader operations are only available in fragment stage. In this case their [Nodes](https://github.com/Unity-Technologies/ShaderGraph/wiki/Node) cannot be connected to **Ports** that define the vertex stage. For example, the following [Nodes](https://github.com/Unity-Technologies/ShaderGraph/wiki/Node) are not valid in vertex stage:
 
-- DDX
-- DDY
-- DDXY
 - Sample Texture 2D
 - Sample Texture 2D Array
 - Sample Texture 3D
