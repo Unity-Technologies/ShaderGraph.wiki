@@ -11,3 +11,26 @@ You can open a contextual [Create Node Menu](https://github.com/Unity-Technologi
 ### Default Inputs
 
 Each **Input Port**, a **Port** on the left side of a [Node](https://github.com/Unity-Technologies/ShaderGraph/wiki/Node) implying that it is for inputting data into the [Node](https://github.com/Unity-Technologies/ShaderGraph/wiki/Node), has a **Default Input**. This appears as a small field connected to the **Port** when there is no [Edge](https://github.com/Unity-Technologies/ShaderGraph/wiki/Edge) connected. This field will display an input for the ports [Data Type](https://github.com/Unity-Technologies/ShaderGraph/wiki/Data-Types) unless the **Port** has a [Port Binding](https://github.com/Unity-Technologies/ShaderGraph/wiki/Port-Bindings).
+
+### Stage Capability
+
+All **Ports** have a Stage Capability. This determines whether this port is capable of being connected to **Ports** on the [Master Node](https://github.com/Unity-Technologies/ShaderGraph/wiki/Master-Node) that are part of the vertex shader definition, fragment shader definition, or both.
+
+Some shader operations are only available in fragment stage. In this case their [Nodes](https://github.com/Unity-Technologies/ShaderGraph/wiki/Node) cannot be connected to **Ports** that define the vertex stage. For example, the following [Nodes](https://github.com/Unity-Technologies/ShaderGraph/wiki/Node) are not valid in vertex stage:
+
+- DDX
+- DDY
+- DDXY
+- Sample Texture 2D
+- Sample Texture 2D Array
+- Sample Texture 3D
+- Normal Create
+- Checkboard
+- Ellipse
+- Polygon
+- Rectangle
+- Rounded Rectangle
+- Triplanar
+- Is Front Face
+
+Sampling Texture 2D type can still be achieved in vertex stage by using the Sample Texture 2D LOD node.
