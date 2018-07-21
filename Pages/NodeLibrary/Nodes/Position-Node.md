@@ -6,7 +6,7 @@ Provides access to the mesh vertex or fragment's **Position**. The coordinate sp
 
 | Name        | Direction           | Type  | Binding | Description |
 |:------------ |:-------------|:-----|:---|:---|
-| Out | Output      |    Vector 3 | None | Mesh's **Position**. |
+| Out | Output      |    Vector 3 | None | Mesh's Fragment or Vertex **Position**. |
 
 ## Parameters
 
