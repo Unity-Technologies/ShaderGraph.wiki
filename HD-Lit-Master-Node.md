@@ -42,6 +42,27 @@ Values supplied to the input **Normal**, **BentNormal**, and **Tangent** are exp
 | Name        | Type           | Options  | Description |
 |:------------ |:-------------|:-----|:---|
 | SurfaceType      | Dropdown | Opaque, Transparent | Defines if the material is transparent |
-| Blend      | Dropdown | Alpha, Premultiply, Additive, Multiply | Defines blend mode of a transparent material |
+| Blend Mode      | Dropdown | Alpha, Premultiply, Additive, Multiply | Defines blend mode of a transparent material |
+| Blend Preserves Specular      | Toggle | On, Off | Blend will only affect diffuse. |
+| Fog     | Toggle | On/Off | Apply fog to transparency. |
+| Draw Before Refraction     | Toggle | On, Off | Draw transparency before refraction pass. |
+| Refraction Model     | Dropdown | None, Plane, Sphere | Model to use for refraction pass. |
+| SSRay Model     | Dropdown | Proxy, Hiz | Projection mode used for refraction pass. |
+| Distortion     | Toggle | On, Off | Use distortion pass. |
+| Mode     | Dropdown | Add, Multiply | Distortion mode. |
+| Depth Test     | Toggle | On, Off | Use depth test for distortion. |
+| Back Then Front Rendering     | Toggle | On, Off | Render back then front faces for transparency. |
+| Sort Priority     | Integer | | User supplied sort priority bias for rendering order. |
+| Alpha Cutoff     | Toggle | On/Off | Use alpha test. |
+| Alpha Cutoff Depth Prepass     | Toggle | On, Off | Use alpha test for depth prepass. |
+| Alpha Cutoff Depth Postpass     | Toggle | On, Off | Use alpha test for depth postpass. |
 | Double Sided      | Dropdown| Disabled, Enabled, Flipped Normals, Mirrored Normals |  |
-| MaterialType      | Dropdown | Standard, Subsurface scattering, Anisotropy, Iridescence, Specular Color, Translucent | Material type desired |
+| MaterialType      | Dropdown | Standard, Subsurface scattering, Anisotropy, Iridescence, Specular Color, Translucent | 
+Material type desired |
+| Transmission     | Toggle | On/Off | Use transmission for subsurface scattering. |
+| Energy Conserving Specular     | Toggle | On, Off | Will conserve the total amount of energy by adjusting diffuse. |
+| Receive decals     | Toggle | On/Off | Surface receives projected decals. |
+| Specular AA     | Toggle | On/Off | Use specular anti-aliasing. |
+| Motion Vectors For Vertex Animation    | Toggle | On, Off | Create motion vectors. |
+| Albedo Affects Emissive    | Toggle | On, Off | Emissive is modulated by albedo. |
+| Specular Occlusion Mode      | Dropdown| Off, On, OnUseBentNormal | Type of specular occlusion to use. |
