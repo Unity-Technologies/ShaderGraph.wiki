@@ -41,8 +41,8 @@ Values supplied to the input **Normal**, **BentNormal**, and **Tangent** are exp
 
 | Name        | Type           | Options  | Description |
 |:------------ |:-------------|:-----|:---|
-| SurfaceType      | Dropdown | Opaque, Transparent | Defines if the material is transparent |
-| Blend Mode      | Dropdown | Alpha, Premultiply, Additive | Defines blend mode of a transparent material |
+| SurfaceType      | Dropdown | Opaque, Transparent | Defines if the material is transparent. |
+| Blend Mode      | Dropdown | Alpha, Premultiply, Additive | Defines blend mode of a transparent material. |
 | Blend Preserves Specular      | Toggle | On, Off | Blend will only affect diffuse. |
 | Fog     | Toggle | On/Off | Apply fog to transparency. |
 | Draw Before Refraction     | Toggle | On, Off | Draw transparency before refraction pass. |
@@ -56,7 +56,7 @@ Values supplied to the input **Normal**, **BentNormal**, and **Tangent** are exp
 | Alpha Cutoff     | Toggle | On/Off | Use alpha test. |
 | Alpha Cutoff Depth Prepass     | Toggle | On, Off | Use alpha test for depth prepass. |
 | Alpha Cutoff Depth Postpass     | Toggle | On, Off | Use alpha test for depth postpass. |
-| Double Sided      | Dropdown| Disabled, Enabled, Flipped Normals, Mirrored Normals |  |
+| Double Sided      | Dropdown| Disabled, Enabled, Flipped Normals, Mirrored Normals | Double sided mode. |
 | MaterialType      | Dropdown | Standard, Subsurface scattering, Anisotropy, Iridescence, Specular Color, Translucent | Material type changes available slots. |
 | Transmission     | Toggle | On, Off | Use transmission for subsurface scattering. |
 | Energy Conserving Specular     | Toggle | On, Off | Will conserve the total amount of energy by adjusting diffuse. |
