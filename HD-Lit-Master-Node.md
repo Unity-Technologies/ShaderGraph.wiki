@@ -10,6 +10,7 @@ Values supplied to the input **Normal** and **BentNormal** are expected to be in
 |:------------ |:-------------|:-----|:---|:---|
 | Albedo      | Input | Vector 3 | None | Defines material's albedo value. Expected range 0 - 1. |
 | Normal      | Input | Vector 3 | Tangent Space Normal | Defines material's normal value. Expects normals in tangent space.  |
+| BentNormal      | Input | Vector 3 | Tangent Space Normal | Defines material's bent normal value. Expects normals in tangent space.  |
 | Emission      | Input | Vector 3 | None | Defines material's emission color value. Expects positive values.  |
 | Metallic      | Input | Vector 1 | None | Defines material's metallic value where 0 is non-metallic and 1 is metallic. Only available in Metallic **Workflow** mode.  |
 | Specular      | Input | Vector 3 | None | Defines material's specular color value. Expected range 0 - 1. Only available in Specular **Workflow** mode.  |
