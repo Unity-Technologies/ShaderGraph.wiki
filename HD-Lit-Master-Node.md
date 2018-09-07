@@ -57,7 +57,7 @@ Values supplied to the input **Normal**, **BentNormal**, and **Tangent** are exp
 | Alpha Cutoff Depth Prepass     | Toggle | On, Off | Use alpha test for depth prepass. |
 | Alpha Cutoff Depth Postpass     | Toggle | On, Off | Use alpha test for depth postpass. |
 | Double Sided      | Dropdown| Disabled, Enabled, Flipped Normals, Mirrored Normals |  |
-| MaterialType      | Dropdown | Standard, Subsurface scattering, Anisotropy, Iridescence, Specular Color, Translucent | Material type desired |
+| MaterialType      | Dropdown | Standard, Subsurface scattering, Anisotropy, Iridescence, Specular Color, Translucent | Material type changes available slots. |
 | Transmission     | Toggle | On, Off | Use transmission for subsurface scattering. |
 | Energy Conserving Specular     | Toggle | On, Off | Will conserve the total amount of energy by adjusting diffuse. |
 | Receive decals     | Toggle | On, Off | Surface receives projected decals. |
