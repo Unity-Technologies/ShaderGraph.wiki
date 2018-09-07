@@ -8,7 +8,7 @@ Values supplied to the input **Normal**, **BentNormal**, and **Tangent** are exp
 
 | Name        | Direction           | Type  | Binding | Description |
 |:------------ |:-------------|:-----|:---|:---|
-| Position      | Input | Vector 3 | None | Object space position. Used for vertex animation. |
+| Position | Input | Vector 3 | None | Object space position. Used for vertex animation. |
 | Albedo      | Input | Vector 3 | None | Defines material's albedo value. Expected range 0 - 1. |
 | Normal      | Input | Vector 3 | Tangent Space Normal | Defines material's normal value. Expects normals in tangent space.  |
 | BentNormal      | Input | Vector 3 | Tangent Space Normal | Defines material's bent normal value. Expects normals in tangent space.  |
