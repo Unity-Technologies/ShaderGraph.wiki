@@ -2,7 +2,7 @@
 
 A [Master Node](https://github.com/Unity-Technologies/ShaderGraph/wiki/Master-Node) for HD Lit rendering. Supports functionality exposed via HDRP Lit shader, including material types **Standard**, **Subsurface Scattering**, **Anisotropy**, **Iridescence**, **SpecularColor**, and **Translucent**.
 
-Values supplied to the input **Normal** and **BentNormal** are expected to be in tangent space. Use the [Transform Node](https://github.com/Unity-Technologies/ShaderGraph/wiki/Transform-Node) to convert to tangent space.
+Values supplied to the input **Normal**, **BentNormal**, and **Tangent** are expected to be in tangent space. Use the [Transform Node](https://github.com/Unity-Technologies/ShaderGraph/wiki/Transform-Node) to convert to tangent space.
 
 ## Ports
 
