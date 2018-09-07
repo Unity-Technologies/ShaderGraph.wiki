@@ -16,7 +16,7 @@ Values supplied to the input **Normal**, **BentNormal**, and **Tangent** are exp
 | Anisotropy      | Input | Vector 1 | None | Defines material's anisotropy value, used for anisotropy material type .  |
 | SubsurfaceMask      | Input | Vector 1 | None | Defines material's mask value for subsurface scattering material type.  |
 | Thickness      | Input | Vector 1 | None | Defines material's thickness value for subsurface scattering/translucent material type.  |
-| DiffusionProfile      | Input | Vector 1 | None | Defines material's diffusion profile for subsurface scattering/translucent material type.  |
+| DiffusionProfile      | Input | Integer (0-16) | None | Defines material's diffusion profile for subsurface scattering/translucent material type.  |
 | IridescenceMask      | Input | Vector 1 | None | Defines material's mask value for iridescence material type.  |
 | IridescenceThickness      | Input | Vector 1 | None | Defines material's iridescence layer thickness value for iridescence material type.  |
 | Specular      | Input | Vector 3 | None | Defines material's specular color value for specular material type.  |
