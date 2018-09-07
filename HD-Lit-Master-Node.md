@@ -36,7 +36,7 @@ Values supplied to the input **Normal**, **BentNormal**, and **Tangent** are exp
 
 | Name        | Type           | Options  | Description |
 |:------------ |:-------------|:-----|:---|
-| Workflow      | Dropdown | Metallic, Specular | Defines workflow mode for the material |
-| Surface      | Dropdown | Opaque, Transparent | Defines if the material is transparent |
+| SurfaceType      | Dropdown | Opaque, Transparent | Defines if the material is transparent |
 | Blend      | Dropdown | Alpha, Premultiply, Additive, Multiply | Defines blend mode of a transparent material |
 | Two Sided      | Toggle | True, False | If true both front and back faces of the mesh are rendered |
+| MaterialType      | Dropdown | Standard, Subsurface scattering, Anisotropy, Iridescence, Specular Color, Translucent | If true both front and back faces of the mesh are rendered |
