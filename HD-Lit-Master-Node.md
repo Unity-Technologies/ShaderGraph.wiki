@@ -52,7 +52,7 @@ Values supplied to the input **Normal**, **BentNormal**, and **Tangent** are exp
 | Mode     | Dropdown | Add, Multiply | Distortion mode. |
 | Depth Test     | Toggle | On, Off | Use depth test for distortion. |
 | Back Then Front Rendering     | Toggle | On, Off | Render back then front faces for transparency. |
-| Sort Priority     | Integer | | User supplied sort priority bias for rendering order. |
+| Sort Priority     | Integer | | User supplied transparent sort priority bias for rendering order. |
 | Alpha Cutoff     | Toggle | On/Off | Use alpha test. |
 | Alpha Cutoff Depth Prepass     | Toggle | On, Off | Use alpha test for depth prepass. |
 | Alpha Cutoff Depth Postpass     | Toggle | On, Off | Use alpha test for depth postpass. |
