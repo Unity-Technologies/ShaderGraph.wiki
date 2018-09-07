@@ -29,7 +29,7 @@ Values supplied to the input **Normal**, **BentNormal**, and **Tangent** are exp
 | AlphaClipThreshold      | Input | Vector 1 | None | Fragments with an alpha below this value will be discarded. Must be enabled via settings. Expected range 0 - 1. |
 | AlphaClipThresholdPrepass      | Input | Vector 1 | None | Fragments with an alpha below this value will be discarded. Must be enabled via settings. Expected range 0 - 1. |
 | AlphaClipThresholdPostpass      | Input | Vector 1 | None | Fragments with an alpha below this value will be discarded. Must be enabled via settings. Expected range 0 - 1. |
-| SpecularAAScreenSpaceVariance      | Input | Vector 1 | None | Controls strength of specular AA reduction. Higher values result in increased blur. Must be enabled via settings.  |
+| SpecularAAVariance      | Input | Vector 1 | None | Controls strength of specular AA reduction. Higher values result in increased blur. Must be enabled via settings.  |
 | SpecularAAThreshold| Input | Vector 1 | None | Controls the limit of specular AA reduction. Higher values allow increased reduction.  |
 | RefractionIndex      | Input | Vector 1 | None | Defines material's index of refraction for refraction effect used with transparency. Refraction must be enabled via settings.  |
 | RefractionColor      | Input | Vector 3 | None | Defines material's transmission color for refraction effect used with transparency. Refraction must be enabled via settings.  |
