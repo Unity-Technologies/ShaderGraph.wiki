@@ -11,7 +11,10 @@ Values supplied to the input **Normal** and **BentNormal** are expected to be in
 | Albedo      | Input | Vector 3 | None | Defines material's albedo value. Expected range 0 - 1. |
 | Normal      | Input | Vector 3 | Tangent Space Normal | Defines material's normal value. Expects normals in tangent space.  |
 | BentNormal      | Input | Vector 3 | Tangent Space Normal | Defines material's bent normal value. Expects normals in tangent space.  |
+| Tangent      | Input | Vector 3 | Tangent Space Tangent | Defines material's tangent value, used with Anisotropy. Expects normals in tangent space.  |
+| SubsurfaceMask      | Input | Vector 1 | None | Defines material's mask value for subsurface scattering.  |
 | Thickness      | Input | Vector 1 | None | Defines material's thickness value for subsurface scattering.  |
+| DiffusionProfile      | Input | Vector 1 | None | Defines material's diffusion profile to use for subsurface scattering.  |
 | CoatMask      | Input | Vector 1 | None | Defines material's coat mask value for applying clear coat.  |
 | Emission      | Input | Vector 3 | None | Defines material's emission color value. Expects positive values.  |
 | Metallic      | Input | Vector 1 | None | Defines material's metallic value where 0 is non-metallic and 1 is metallic. Only available in Metallic **Workflow** mode.  |
