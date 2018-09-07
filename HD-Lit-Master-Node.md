@@ -28,7 +28,7 @@ Values supplied to the input **Normal** and **BentNormal** are expected to be in
 | Alpha Clip Threshold      | Input | Vector 1 | None | Fragments with an alpha below this value will be discarded. Requires a node connection. Expected range 0 - 1. |
 | RefractionIndex      | Input | Vector 1 | None | Defines material's index of refraction for refraction effect used with transparency.  |
 | RefractionColor      | Input | Vector 3 | None | Defines material's transmission color for refraction effect used with transparency.  |
-| RefractionDistance      | Input | Vector 3 | None | Defines material's refraction transmission distance (m) for refraction effect used with transparency.  |
+| RefractionDistance      | Input | Vector 1 | None | Defines material's refraction transmission distance (m) for refraction effect used with transparency.  |
 | Distortion      | Input | Vector 2 | None | Defines material's distortion vector in X and Y, when distortion is active.  |
 | DistortionBlur      | Input | Vector 1 | None | Defines material's distortion blur, applied to distortion when distortion is active.  |
 
