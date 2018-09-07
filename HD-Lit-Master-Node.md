@@ -42,7 +42,7 @@ Values supplied to the input **Normal**, **BentNormal**, and **Tangent** are exp
 | Name        | Type           | Options  | Description |
 |:------------ |:-------------|:-----|:---|
 | SurfaceType      | Dropdown | Opaque, Transparent | Defines if the material is transparent |
-| Blend Mode      | Dropdown | Alpha, Premultiply, Additive, Multiply | Defines blend mode of a transparent material |
+| Blend Mode      | Dropdown | Alpha, Premultiply, Additive | Defines blend mode of a transparent material |
 | Blend Preserves Specular      | Toggle | On, Off | Blend will only affect diffuse. |
 | Fog     | Toggle | On/Off | Apply fog to transparency. |
 | Draw Before Refraction     | Toggle | On, Off | Draw transparency before refraction pass. |
